@@ -10,12 +10,12 @@ The password is the same one used for the goto-observatory.org wiki. Contact And
 
 Available catalogues
 --------------------
-- APASS DR9 (`apassdr9_main`)
-- Gaia DR1 Source (`gaiadr1_gaia_source`)
-- Gaia DR1 TGAS (`gaiadr1_gaia_tgas`)
-- PanStarrs DR1 (`panstarrs_dr1_stackobjectthin`)
-- SDSS DR9 (`sdssdr9_phototag`)
-- 2MASS (`twomass_psc`)
+- APASS DR9 (`[apass_dr9](apass_dr9_schema)`)
+- Gaia DR1 Source (`[gaiadr1_gaia_source](gaiadr1_gaia_source_schema)`)
+- Gaia DR1 TGAS (`[gaiadr1_gaia_tgas](gaiadr1_gaia_tgas_schema)`)
+- PanStarrs DR1 (`[panstarrs_dr1_stackobjectthin](panstarrs_dr1_stackobjectthin_schema)`)
+- SDSS DR9 (`[sdssdr9_phototag](sdssdr9_phototag_schema)`)
+- 2MASS (`[twomass_psc](twomass_psc_schema)`)
 
 Example code
 ------------
