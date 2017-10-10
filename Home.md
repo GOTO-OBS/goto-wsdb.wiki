@@ -3,8 +3,8 @@ This is the wiki for the Gravitational-Wave Optical Transient Observer (GOTO) Wo
 Connection information
 -----------------------
 - **Database**: wsdb
-- **Host**: goto-observatory.org
 - **Username**: goto
+- **Hostname**: goto-observatory.org
 
 The password is the same one used for the goto-observatory.org wiki. Contact Andy Casey (via Slack or andrew.casey@monash.edu) for details.
 
