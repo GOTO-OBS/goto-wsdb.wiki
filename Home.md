@@ -13,7 +13,7 @@ Available catalogues
 - APASS DR9 ([`apass_dr9` schema](https://github.com/GOTO-OBS/goto-wsdb/wiki/Catalog:-APASS-DR9))
 - Gaia DR1 Source ([`gaiadr1_gaia_source` schema](https://github.com/GOTO-OBS/goto-wsdb/wiki/Catalog:-Gaia-DR1-Source))
 - Gaia DR1 TGAS ([`gaiadr1_gaia_tgas` schema](https://github.com/GOTO-OBS/goto-wsdb/wiki/Catalog:-Gaia-DR1-TGAS))
-- PanStarrs DR1 ([`panstarrs_dr1_stackobjectthin` schema](panstarrs_dr1_stackobjectthin_schema))
+- PanStarrs DR1 ([`panstarrs_dr1_stackobjectthin` schema](https://github.com/GOTO-OBS/goto-wsdb/wiki/Catalog:-PanSTARRS-DR1))
 - SDSS DR9 ([`sdssdr9_phototag` schema](https://github.com/GOTO-OBS/goto-wsdb/wiki/CATALOG:-SDSS-DR9-phototag))
 - 2MASS ([`twomass_psc` schema](https://github.com/GOTO-OBS/goto-wsdb/wiki/Catalog:-2MASS))
 
