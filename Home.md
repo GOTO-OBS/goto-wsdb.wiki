@@ -11,8 +11,8 @@ The password is the same one used for the goto-observatory.org wiki. Contact And
 Available catalogues
 --------------------
 - APASS DR9 ([`apass_dr9` schema](https://github.com/GOTO-OBS/goto-wsdb/wiki/Catalog:-APASS-DR9))
-- Gaia DR1 Source ([`gaiadr1_gaia_source` schema](gaiadr1_gaia_source_schema))
-- Gaia DR1 TGAS ([`gaiadr1_gaia_tgas` schema](gaiadr1_gaia_tgas_schema))
+- Gaia DR1 Source ([`gaiadr1_gaia_source` schema](https://github.com/GOTO-OBS/goto-wsdb/wiki/Catalog:-Gaia-DR1-Source))
+- Gaia DR1 TGAS ([`gaiadr1_gaia_tgas` schema](https://github.com/GOTO-OBS/goto-wsdb/wiki/Catalog:-Gaia-DR1-TGAS))
 - PanStarrs DR1 ([`panstarrs_dr1_stackobjectthin` schema](panstarrs_dr1_stackobjectthin_schema))
 - SDSS DR9 ([`sdssdr9_phototag` schema](sdssdr9_phototag_schema))
 - 2MASS ([`twomass_psc` schema](twomass_psc_schema))
