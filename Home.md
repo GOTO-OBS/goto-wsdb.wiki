@@ -15,7 +15,7 @@ Available catalogues
 - Gaia DR1 TGAS ([`gaiadr1_gaia_tgas` schema](https://github.com/GOTO-OBS/goto-wsdb/wiki/Catalog:-Gaia-DR1-TGAS))
 - PanStarrs DR1 ([`panstarrs_dr1_stackobjectthin` schema](panstarrs_dr1_stackobjectthin_schema))
 - SDSS DR9 ([`sdssdr9_phototag` schema](sdssdr9_phototag_schema))
-- 2MASS ([`twomass_psc` schema](twomass_psc_schema))
+- 2MASS ([`twomass_psc` schema](https://github.com/GOTO-OBS/goto-wsdb/wiki/Catalog:-2MASS))
 
 Example code
 ------------
