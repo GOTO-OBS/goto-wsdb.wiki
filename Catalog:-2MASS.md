@@ -67,4 +67,4 @@ nopt_mchs       | smallint          |           | The number of USNO-A2.0 or Tyc
 ext_key         | integer           |           | Unique identification number of the record in the XSC that corresponds to this point source
 scan_key        | integer           |           | Unique identification number of the record in the Scan Information Table that corresponds to the survey scan in which this source was detected
 coadd_key       | integer           |           | Unique identification number of the record in the Atlas Image Data Table that corresponds to the Image in which the position of this source falls
-coadd           | smallin           |           | Sequence number of the Atlas Image in which the position of this source falls
+coadd           | smallint          |           | Sequence number of the Atlas Image in which the position of this source falls
